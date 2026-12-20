@@ -4,6 +4,10 @@ A 16-key calculator with a 128 x 32 OLED and low-profile Kailh Choc switches, ru
 
 I built it to challenge myself, to use a screen in one of my builds, and to try Choc switches without committing to a full keyboard.
 
+![Calculator render with all electronics](images/Calculator%20Render.webp)
+
+*Render of the full CAD assembly: case, PCB, XIAO RP2040, OLED, 16 Choc switches and keycaps.*
+
 ## Features
 
 - 4 x 4 key matrix: digits, operators, equals and clear

@@ -85,3 +85,7 @@ The full process is in [`Calculator Assembly.mp4`](video/Calculator%20Assembly.m
 
 ## Images
 <img width="1228" height="916" alt="Calculator" src="https://github.com/user-attachments/assets/9f73c4b3-65e4-411f-b088-4195e79cb881" />
+
+## Credits
+
+The Choc switch, OLED and XIAO footprints and 3D models come from Joe Scotto's [ScottoKeebs KiCad library](https://github.com/joe-scotto/scottokeebs) (CC BY-NC-SA 4.0).
